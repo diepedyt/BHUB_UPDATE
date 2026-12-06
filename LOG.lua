@@ -151,4 +151,28 @@ return {
             },
         },
     },
+    [10629695169] = {
+        [1] = {
+            [1] = {
+                ["Title"] = "Steampunk",
+                ["Content"] = "Auto Use Steamforged Cog — Uses cogs on selected pets.",
+            },
+            [2] = {
+                ["Title"] = "Steampunk",
+                ["Content"] = "Auto Buy Sky Airship Stock — Buys the stock you select.",
+            },
+            [3] = {
+                ["Title"] = "Egg",
+                ["Content"] = "Travel to Eggs — Goes straight to the egg's island when possible.",
+            },
+            [4] = {
+                ["Title"] = "Tap & Rebirth",
+                ["Content"] = "Go To Best Tap Island — Picks the best island in your highest available world.",
+            },
+            [5] = {
+                ["Title"] = "Minigames",
+                ["Content"] = "Auto Complete Bouncy Obby — Follows the new egg hatch requirement.",
+            },
+        },
+    },
 }
