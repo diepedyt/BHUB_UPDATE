@@ -174,5 +174,51 @@ return {
                 ["Content"] = "Auto Complete Bouncy Obby — Follows the new egg hatch requirement.",
             },
         },
+        [2] = {
+            [1] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Farm Star Shower: Travels to Christmas and farms falling stars.",
+            },
+            [2] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Sleigh Run: Uses snowflakes to ride the sleigh and collect presents.",
+            },
+            [3] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Evolve Selected Secrets: Uses shards to reroll the secret pets you select.",
+            },
+            [4] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Claim Winter Pass: Claims unlocked Winter Pass rewards.",
+            },
+            [5] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Open Christmas Gifts: Opens the gift types you select.",
+            },
+            [6] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Open Frozen Chest: Uses Frost Keys to open chests in batches.",
+            },
+            [7] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Claim Christmas Index: Claims Christmas pet and egg index rewards.",
+            },
+            [8] = {
+                ["Title"] = "Egg",
+                ["Content"] = "Auto Buy Selected Egg: Supports Christmas eggs and travels to them.",
+            },
+            [9] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Farm Star Shower: Stays in Christmas between stars while the shower is active.",
+            },
+            [10] = {
+                ["Title"] = "Fishing",
+                ["Content"] = "Auto Fish: Fixed travel to Frozen Lake.",
+            },
+            [11] = {
+                ["Title"] = "Misc 2",
+                ["Content"] = "Auto Redeem Codes: Added MERRYCHRISTMAS.",
+            },
+        },
     },
 }
