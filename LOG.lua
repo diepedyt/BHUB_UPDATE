@@ -224,13 +224,13 @@ return {
     [10778033190] = {
         [1] = {
             [1] = {
-                ["Title"] = "Anime Champions X - Initial Release",
-                ["Content"] = "Start in Progression to farm enemies and bosses or repair portals automatically. Use the Quests tabs to choose which quests to work on.",
+                ["Title"] = "Anime Champions X - Release",
+                ["Content"] = "Welcome to Banana Hub!",
                 ["Duration"] = 9,
             },
             [2] = {
-                ["Title"] = "Champions, Raids & Towers",
-                ["Content"] = "Pick a banner in Summon, then use Champions to auto-equip and level your team. You can also automate Raids, Infinite Tower and Elemental Tower.",
+                ["Title"] = "Join Our Discord",
+                ["Content"] = "discord.gg/BananaHub",
                 ["Duration"] = 9,
             },
         },
