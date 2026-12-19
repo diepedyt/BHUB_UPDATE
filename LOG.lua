@@ -282,5 +282,19 @@ return {
                 ["Content"] = "Best Summon: Skips event banners.",
             },
         },
+        [3] = {
+            [1] = {
+                ["Title"] = "Quests (S)",
+                ["Content"] = "Story Quest Lines now update automatically as new story quests become available.",
+            },
+            [2] = {
+                ["Title"] = "Holiday",
+                ["Content"] = "Fixed Auto Break Christmas Gifts getting stuck in combat when switching worlds.",
+            },
+            [3] = {
+                ["Title"] = "Raids",
+                ["Content"] = "Fixed Auto Claim Raid Chests skipping chests that appear shortly after a victory.",
+            },
+        },
     },
 }
