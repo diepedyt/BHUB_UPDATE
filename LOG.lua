@@ -234,5 +234,43 @@ return {
                 ["Duration"] = 9,
             },
         },
+        [2] = {
+            [1] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Auto Start Defense: Starts Defense runs automatically.",
+            },
+            [2] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Auto Assign Guards: Assigns guards to defend lanes.",
+            },
+            [3] = {
+                ["Title"] = "Shops",
+                ["Content"] = "Auto Buy Selected Defense Shop Items: Buys your chosen Defense Shop items.",
+            },
+            [4] = {
+                ["Title"] = "Champions",
+                ["Content"] = "Auto Equip Best Champions: Counts critical hits when comparing damage.",
+            },
+            [5] = {
+                ["Title"] = "Progression",
+                ["Content"] = "Best Defeatable Packs: Accounts for excess damage carried to the next enemy.",
+            },
+            [6] = {
+                ["Title"] = "Raids",
+                ["Content"] = "Best Defeatable Tier: Accounts for boss guards, your selected team and optional side rooms.",
+            },
+            [7] = {
+                ["Title"] = "Progression",
+                ["Content"] = "Auto Farm Bosses: Travels to the boss world and follows farming priorities.",
+            },
+            [8] = {
+                ["Title"] = "Quests (S)",
+                ["Content"] = "Boss Quests: Travels to the correct world for boss objectives across quest tabs.",
+            },
+            [9] = {
+                ["Title"] = "Summon",
+                ["Content"] = "Best Summon: Skips event banners.",
+            },
+        },
     },
 }
