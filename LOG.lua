@@ -220,6 +220,16 @@ return {
                 ["Content"] = "Auto Redeem Codes: Added MERRYCHRISTMAS.",
             },
         },
+        [3] = {
+            [1] = {
+                ["Title"] = "Christmas",
+                ["Content"] = "Auto Sleigh Run now waits until you have enough Snowflakes for a ride before entering Christmas World.",
+            },
+            [2] = {
+                ["Title"] = "Tap & Rebirth",
+                ["Content"] = "Script Loading now retries automatically after a startup error that could stop the hub from opening.",
+            },
+        },
     },
     [10778033190] = {
         [1] = {
