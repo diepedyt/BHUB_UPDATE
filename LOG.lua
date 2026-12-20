@@ -302,5 +302,19 @@ return {
                 ["Content"] = "Improved every system in the Systems tab.",
             },
         },
+        [5] = {
+            [1] = {
+                ["Title"] = "Progression",
+                ["Content"] = "Improved Auto Farm Bosses Priority",
+            },
+            [2] = {
+                ["Title"] = "Champions",
+                ["Content"] = "Fixed Auto Equip Best Champions",
+            },
+            [3] = {
+                ["Title"] = "Holiday",
+                ["Content"] = "Fixed Auto Break Christmas Gifts",
+            },
+        },
     },
 }
