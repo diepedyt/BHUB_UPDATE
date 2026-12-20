@@ -316,5 +316,15 @@ return {
                 ["Content"] = "Fixed Auto Break Christmas Gifts",
             },
         },
+        [6] = {
+            [1] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Added Prioritize Chests to the Defense tab",
+            },
+            [2] = {
+                ["Title"] = "Progression",
+                ["Content"] = "Fixed Boss Difficulty Estimates for Auto Farm Bosses and Quests",
+            },
+        },
     },
 }
