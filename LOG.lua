@@ -296,5 +296,11 @@ return {
                 ["Content"] = "Fixed Auto Claim Raid Chests skipping chests that appear shortly after a victory.",
             },
         },
+        [4] = {
+            [1] = {
+                ["Title"] = "Systems",
+                ["Content"] = "Improved every system in the Systems tab.",
+            },
+        },
     },
 }
