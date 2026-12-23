@@ -326,5 +326,35 @@ return {
                 ["Content"] = "Fixed Boss Difficulty Estimates for Auto Farm Bosses and Quests",
             },
         },
+        [7] = {
+            [1] = {
+                ["Title"] = "Defense (P)",
+                ["Content"] = "Added the new Defense (P) tab",
+            },
+            [2] = {
+                ["Title"] = "Defense (P)",
+                ["Content"] = "Added Wait for Other Players",
+            },
+            [3] = {
+                ["Title"] = "Defense (P)",
+                ["Content"] = "Added Join Other Players",
+            },
+            [4] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Added Auto Retry Defense",
+            },
+            [5] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Added Max Defense Retries to the Defense tab",
+            },
+            [6] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Added Quit at Wave to the Defense tab",
+            },
+            [7] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Added Only Quit After Collecting a Chest to the Defense tab",
+            },
+        },
     },
 }
