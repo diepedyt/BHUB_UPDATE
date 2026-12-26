@@ -356,5 +356,59 @@ return {
                 ["Content"] = "Added Only Quit After Collecting a Chest to the Defense tab",
             },
         },
+        [8] = {
+            [1] = {
+                ["Title"] = "Dungeons",
+                ["Content"] = "Added the new Dungeons tab",
+            },
+            [2] = {
+                ["Title"] = "Dungeons",
+                ["Content"] = "Added Auto Dungeons",
+            },
+            [3] = {
+                ["Title"] = "Dungeons (P)",
+                ["Content"] = "Added the new Dungeons (P) tab",
+            },
+            [4] = {
+                ["Title"] = "Dungeons (P)",
+                ["Content"] = "Added Wait for Other Players",
+            },
+            [5] = {
+                ["Title"] = "Dungeons (P)",
+                ["Content"] = "Added Join Other Players",
+            },
+            [6] = {
+                ["Title"] = "Holiday",
+                ["Content"] = "Added Auto Join King Yeti",
+            },
+            [7] = {
+                ["Title"] = "Champions",
+                ["Content"] = "Added Auto Equip Best Gear",
+            },
+            [8] = {
+                ["Title"] = "Systems",
+                ["Content"] = "Added Auto Forge Gear",
+            },
+            [9] = {
+                ["Title"] = "Systems",
+                ["Content"] = "Added Select Gear to the Systems tab",
+            },
+            [10] = {
+                ["Title"] = "Progression",
+                ["Content"] = "Improved Boss Difficulty Estimates With Guard Breaker",
+            },
+            [11] = {
+                ["Title"] = "Summon",
+                ["Content"] = "Fixed Auto Open Summon for Rotating Holiday Banners",
+            },
+            [12] = {
+                ["Title"] = "Defense",
+                ["Content"] = "Fixed Select Boon Cards",
+            },
+            [13] = {
+                ["Title"] = "Quests (S)",
+                ["Content"] = "Fixed Flag and Object Quests",
+            },
+        },
     },
 }
